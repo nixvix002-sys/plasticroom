@@ -1,0 +1,9 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="plasticroom"
+version="1.0.0"
+displayName="Plastic Room"
+description="A plastic room, a sedative and a knife."
