@@ -12,6 +12,8 @@ jobs:
       - run: |
           curl -fLo mdk.zip https://maven.minecraftforge.net/net/minecraftforge/forge/1.20.1-47.3.0/forge-1.20.1-47.3.0-mdk.zip
           unzip -q mdk.zip -d mdk
+                   unzip -qo plasticroom*.zip
+          rm -rf mdk/src
           rm -rf mdk/src
           cp -r src mdk/src
           cd mdk
